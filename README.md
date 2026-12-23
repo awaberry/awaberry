@@ -1,3 +1,15 @@
+# awaBerry is now Awacino
+
+awaBerry has become **Awacino – Beam into your networks.**
+
+→ [www.awacino.com](https://www.awacino.com) · [github.com/awacino](https://github.com/awacino)
+
+**Awacino is free for personal use.**
+
+The other repositories here are archived and kept for reference.
+
+---
+
 awaBerry - Secure and Seamless Remote Access to Devices and Automation
 =================================
 
